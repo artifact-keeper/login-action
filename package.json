@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "description": "GitHub Action: log in to Artifact Keeper without a stored secret, using GitHub OIDC",
+  "license": "MIT",
   "scripts": {
     "build": "ncc build src/index.js --out dist --license licenses.txt",
     "test": "node --test test.mjs"
