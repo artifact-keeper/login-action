@@ -13,7 +13,7 @@ permissions:
 
 steps:
   - id: ak
-    uses: openteams-ai/artifact-keeper-login@<commit sha>
+    uses: artifact-keeper/login-action@<commit sha>
     with:
       url: https://artifacts.example.com
 
