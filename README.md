@@ -13,7 +13,7 @@ permissions:
 
 steps:
   - id: ak
-    uses: openteams-ai/artifact-keeper-login@<commit sha>
+    uses: artifact-keeper/login-action@<commit sha>
     with:
       url: https://artifacts.example.com
 
@@ -32,9 +32,16 @@ steps:
 | `token` | Short-lived Artifact Keeper access token, masked in logs. |
 | `username` | The Artifact Keeper service account the token belongs to. |
 
+Requires Artifact Keeper 1.10.0 or later, which resolves the CI OIDC provider
+from the token's `iss` claim, so the exchange needs no request body.
+
 On the Artifact Keeper side, an admin creates a GitHub CI OIDC provider
 (issuer `https://token.actions.githubusercontent.com`, audience as above) and a
 mapping whose claim filters admit the job.
+
+This action was previously published as `openteams-ai/artifact-keeper-login`.
+Workflows using that path should switch to `artifact-keeper/login-action`; the
+commit SHAs are the same.
 
 Built on GitHub's `@actions/core`. `dist/index.js` is the bundled action
 (`npm ci --ignore-scripts && npm run build`); CI fails if it does not match
