@@ -1,5 +1,5 @@
 {
-  "name": "artifact-keeper-login",
+  "name": "login-action",
   "private": true,
   "type": "module",
   "description": "GitHub Action: log in to Artifact Keeper without a stored secret, using GitHub OIDC",
